@@ -5,6 +5,9 @@ A simple, real-time stock dashboard built with Python. Retrieve and track live s
 ![screenshot](assets/1.png)
 |:--:|
  | Home Page |
+ ![screenshot](assets/2.png)
+ |:--:|
+ | Stock Price Trends |
 
 ## Features
 
